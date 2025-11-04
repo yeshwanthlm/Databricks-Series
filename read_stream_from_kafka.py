@@ -42,4 +42,7 @@ df_parsed = df_clean.select(
     from_json(col("clean_value"), schema).alias("data")
 ).select("data.*")
 
-display(df_parsed)
+display(
+    df_parsed,
+    checkpointLocation = "s3://YOUR_EXTERNAL_LOCATION_BUCKET_NAME/checkpoints/sample_data_users"
+)

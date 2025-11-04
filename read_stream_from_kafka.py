@@ -19,7 +19,7 @@ kafka_options = {
     "kafka.bootstrap.servers": confluentBootstrapServers,
     "kafka.security.protocol": "SASL_SSL",
     "kafka.sasl.mechanism": "PLAIN",
-    "kafka.sasl.jaas.config": 'kafkashaded.org.apache.kafka.common.security.plain.PlainLoginModule required username="FPJMHVAMH6YIYH4B" password="cfltWWUXSbRhRspqviQuiysk7GZEkmM/iN+10xn+cZ99vJ4gJgbEW43H+m5dkV0Q";',
+    "kafka.sasl.jaas.config": 'kafkashaded.org.apache.kafka.common.security.plain.PlainLoginModule required username="*****************" password="****************************************";',
     "subscribe": confluentTopicName,
     "startingOffsets": "earliest",
 }

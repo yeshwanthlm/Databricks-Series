@@ -50,3 +50,8 @@ Kafka Topics → Spark Streaming → Bronze Tables → Silver/Gold Tables
      ↓                    ↓                ↓
   Events          Transformations      Analytics
 ```
+
+For detailed production architecture, see:
+- **ARCHITECTURE.md** - Complete production architecture documentation
+- **architecture-drawio.xml** - Visual architecture diagram (import into Draw.io)
+- **production-config-examples.py** - Production-ready configuration examples

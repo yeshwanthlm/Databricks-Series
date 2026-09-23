@@ -14,3 +14,39 @@ Follow us:
 * Book 1:1 Meeting with me: https://topmate.io/techwithyeshwanth
 
 #Databricks #Lakehouse #DataEngineering #BigData #Analytics #DataLakes #DataWarehouse #MachineLearning #CloudComputing #DataScience #DataPlatform #TechWithYeshwanth
+
+## Kafka Streaming Examples
+
+This repository contains practical examples of streaming data pipelines using Kafka and Databricks:
+
+### Notebooks
+
+1. **read_stream_from_kafka.py** - Basic example of reading from Kafka topic and displaying data
+2. **kafka_to_bronze_streaming.py** - Complete example of continuous streaming from Kafka to Bronze table
+3. **kafka_dlt_bronze.py** - Delta Live Tables implementation for automated streaming pipeline
+4. **multiple_kafka_topics_bronze.py** - Reading from multiple Kafka topics simultaneously
+5. **kafka_realtime_transformations.py** - Real-time data transformations and enrichments
+
+### Key Features
+
+- **Continuous Streaming**: Process events in real-time as they arrive
+- **Bronze Tables**: Raw data ingestion with metadata tracking
+- **Delta Live Tables**: Automated pipeline management with data quality expectations
+- **Multi-topic Support**: Handle multiple Kafka topics in parallel
+- **Real-time Transformations**: Clean, validate, and enrich data on-the-fly
+- **Watermarking**: Handle late-arriving data with windowed operations
+
+### Quick Start
+
+1. Configure your Kafka connection parameters in each notebook
+2. Set up your external location for checkpoints (S3/ADLS)
+3. Run the notebooks in Databricks
+4. Monitor streaming queries and query Bronze tables in real-time
+
+### Architecture
+
+```
+Kafka Topics → Spark Streaming → Bronze Tables → Silver/Gold Tables
+     ↓                    ↓                ↓
+  Events          Transformations      Analytics
+```
